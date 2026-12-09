@@ -7,5 +7,6 @@ export const items = sqliteTable('items', {
   category: text('category').notNull().default('Allgemein'),
   note: text('note').notNull().default(''),
   done: integer('done', { mode: 'boolean' }).notNull().default(false),
+  rating: integer('rating').notNull().default(3),
   createdAt: text('created_at').notNull(),
 })
